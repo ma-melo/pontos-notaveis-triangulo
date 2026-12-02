@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caderno de Investigação · Pontos Notáveis do Triângulo</title>
+  <meta name="description" content="Caderno interativo para alunos do 8º ano investigarem baricentro, incentro, circuncentro e ortocentro.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/caderno.css">
+</head>
+<body>
+
+<header class="topo">
+  <div class="topo-marca">
+    <span class="topo-icone" aria-hidden="true">△</span>
+    <div>
+      <p class="topo-titulo">Explorando Geometria - Caderno de Investigação</p>
+      <p class="topo-sub">Pontos Notáveis do Triângulo · 8º ano</p>
+
+    </div>
+  </div>
+  <div class="topo-aluno" id="topo-aluno" aria-live="polite"></div>
+</header>
+
+<nav class="abas" aria-label="Páginas do caderno">
+  <button type="button" data-ir="inicio" class="aba c-cinza">Início</button>
+  <button type="button" data-ir="conceitos" class="aba c-tinta">Conceitos</button>
+  <button type="button" data-ir="aquecimento" class="aba c-amarelo">Aquecimento</button>
+  <button type="button" data-ir="baricentro" class="aba c-azul">Baricentro</button>
+  <button type="button" data-ir="incentro" class="aba c-verde">Incentro</button>
+  <button type="button" data-ir="circuncentro" class="aba c-vermelho">Circuncentro</button>
+  <button type="button" data-ir="ortocentro" class="aba c-laranja">Ortocentro</button>
+  <button type="button" data-ir="bico" class="aba c-bico">BICO</button>
+  <button type="button" data-ir="juntando" class="aba c-roxo">Juntando tudo</button>
+  <button type="button" data-ir="fixacao" class="aba c-turquesa">Fixação</button>
+  <button type="button" data-ir="enviar" class="aba c-cinza">Enviar</button>
+</nav>
+
+<main class="folha" id="folha">
+
+<!-- ===================== INÍCIO ===================== -->
+<section class="pagina" id="inicio" data-titulo="Início">
+  <h1 class="titulo-pagina">Pontos Notáveis do Triângulo</h1>
+  <p class="lead">Neste caderno, você vai <mark>construir</mark>, <mark>observar</mark> e <mark>explicar</mark> os quatro pontos especiais que todo triângulo tem: o BICO. Nada de fórmula pronta: quem descobre é você!</p>
+
+  <div class="cartao">
+    <h2>Quem está investigando?</h2>
+    <div class="campos-aluno">
+      <label>Nome completo
+        <input type="text" name="aluno_nome" data-rotulo="Nome" autocomplete="name" required>
+      </label>
+      <label>Turma
+        <input type="text" name="aluno_turma" data-rotulo="Turma" placeholder="ex.: 801" required>
+      </label>
+      <label>Nº
+        <input type="text" name="aluno_numero" data-rotulo="Número" inputmode="numeric" class="campo-curto">
+      </label>
+    </div>
+  </div>
+
+  <h2 class="nao-imprimir">Como funciona</h2>
+  <ol class="ciclo">
+    <li><span class="ciclo-icone c-azul">1</span><b>Construa</b> as linhas do triângulo no quadro, arrastando os pontos vermelhos.</li>
+    <li><span class="ciclo-icone c-verde">2</span><b>Observe</b> o que acontece. Arraste os vértices A, B e C e veja se continua igual.</li>
+    <li><span class="ciclo-icone c-amarelo">3</span><b>Conjecture:</b> escreva o que você acha que está acontecendo.</li>
+    <li><span class="ciclo-icone c-vermelho">4</span><b>Justifique:</b> explique com suas palavras por que isso acontece.</li>
+  </ol>
+
+  <div class="aviso">
+    <p><b>Seu trabalho fica salvo neste navegador.</b> Pode fechar e voltar depois, no mesmo computador ou celular. Quando terminar tudo, vá até a aba <b>Enviar</b>.</p>
+  </div>
+
+  <div class="navegacao">
+    <span></span>
+    <button type="button" class="btn" data-ir="conceitos">Começar →</button>
+  </div>
+</section>
+
+<!-- ===================== CONCEITOS ===================== -->
+<section class="pagina" id="conceitos" data-titulo="Conceitos">
+  <p class="etiqueta c-cinza">Para começar</p>
+  <h1 class="titulo-pagina">O que vamos estudar?</h1>
+  <p class="lead">Todo triângulo, por mais “torto” que seja, esconde <mark>quatro pontos especiais</mark>. Eles são chamados de <b>pontos notáveis</b>. Antes de procurar por eles, vamos conhecer as ferramentas que você vai usar.</p>
+
+  <div class="cartao destaque-conceito">
+    <h2>O que é um ponto notável?</h2>
+    <p>É um ponto que todo triângulo tem e que é encontrado sempre do mesmo jeito: <b>traçando três linhas especiais, uma para cada vértice ou lado</b>. O curioso é que essas três linhas sempre se cruzam no mesmo ponto. Você vai conferir isso com as próprias mãos!</p>
+    <p>Os quatro pontos notáveis são o <b class="cor-g">Baricentro</b>, o <b class="cor-i">Incentro</b>, o <b class="cor-o">Circuncentro</b> e o <b class="cor-h">Ortocentro</b>. Junte as iniciais e você tem um jeito fácil de lembrar: <span class="bico-sigla"><span class="cor-g">B</span><span class="cor-i">I</span><span class="cor-o">C</span><span class="cor-h">O</span></span>.</p>
+  </div>
+
+  <h2>1. As quatro linhas especiais</h2>
+  <p>Cada ponto notável nasce de um tipo de linha. Olhe as figuras com atenção: os detalhes (risquinhos e quadradinhos) fazem toda a diferença.</p>
+  <div class="grade-conceitos">
+    <div class="conceito c-borda-g">
+      <svg viewBox="0 0 220 160" class="fig" role="img" aria-label="Mediana do vértice A até o ponto médio M de BC"><polygon points="70,22 18,138 202,138" class="fig-tri"/><line x1="70" y1="22" x2="110" y2="138" class="fig-linha" style="stroke:var(--c-baricentro)"/><line x1="64" y1="133" x2="64" y2="143" class="fig-tique"/><line x1="156" y1="133" x2="156" y2="143" class="fig-tique"/><circle cx="110" cy="138" r="3.2" style="fill:var(--c-baricentro)" class="fig-ponto"/><text x="110" y="154" text-anchor="middle" class="fig-txt">M</text><text x="66.1" y="15.7" text-anchor="middle" class="fig-vert">A</text><text x="7.2" y="148.3" text-anchor="middle" class="fig-vert">B</text><text x="213.3" y="147.1" text-anchor="middle" class="fig-vert">C</text></svg>
+      <h3>Mediana</h3>
+      <p>Sai de um <b>vértice</b> e vai até o <b>ponto médio do lado oposto</b>. Os risquinhos mostram que as duas metades do lado são iguais.</p>
+    </div>
+    <div class="conceito c-borda-i">
+      <svg viewBox="0 0 220 160" class="fig" role="img" aria-label="Bissetriz do ângulo A, dividindo-o em dois ângulos iguais"><polygon points="70,22 18,138 202,138" class="fig-tri"/><line x1="70" y1="22" x2="95.2" y2="138" class="fig-linha" style="stroke:var(--c-incentro)"/><path d="M60.2 43.9 A24 24 0 0 0 75.1 45.5" class="fig-arco" style="stroke:var(--c-incentro)" /><path d="M76.4 51.3 A30 30 0 0 0 92.5 41.8" class="fig-arco" style="stroke:var(--c-incentro)" /><path d="M59 46.6 A27 27 0 0 0 75.7 48.4" class="fig-arco" style="stroke:var(--c-incentro)" /><circle cx="95.2" cy="138" r="3.2" style="fill:var(--c-incentro)" class="fig-ponto"/><text x="66.1" y="15.7" text-anchor="middle" class="fig-vert">A</text><text x="7.2" y="148.3" text-anchor="middle" class="fig-vert">B</text><text x="213.3" y="147.1" text-anchor="middle" class="fig-vert">C</text></svg>
+      <h3>Bissetriz</h3>
+      <p>Sai de um <b>vértice</b> e <b>divide o ângulo</b> desse vértice em <b>duas partes iguais</b>. Os arquinhos mostram os dois ângulos iguais.</p>
+    </div>
+    <div class="conceito c-borda-o">
+      <svg viewBox="0 0 220 160" class="fig" role="img" aria-label="Mediatriz do lado BC: perpendicular a BC pelo ponto médio"><polygon points="70,22 18,138 202,138" class="fig-tri"/><line x1="110" y1="13" x2="110" y2="156" class="fig-linha" style="stroke:var(--c-circuncentro)"/><line x1="64" y1="133" x2="64" y2="143" class="fig-tique"/><line x1="156" y1="133" x2="156" y2="143" class="fig-tique"/><polyline points="118,138 118,130 110,130" class="fig-reto"/><circle cx="110" cy="138" r="3.2" style="fill:var(--c-circuncentro)" class="fig-ponto"/><text x="66.1" y="15.7" text-anchor="middle" class="fig-vert">A</text><text x="7.2" y="148.3" text-anchor="middle" class="fig-vert">B</text><text x="213.3" y="147.1" text-anchor="middle" class="fig-vert">C</text></svg>
+      <h3>Mediatriz</h3>
+      <p>É uma reta que passa pelo <b>ponto médio de um lado</b> e forma <b>90°</b> com ele. Atenção: ela <b>não precisa passar por um vértice</b>!</p>
+    </div>
+    <div class="conceito c-borda-h">
+      <svg viewBox="0 0 220 160" class="fig" role="img" aria-label="Altura do vértice A, formando 90 graus com BC"><polygon points="70,22 18,138 202,138" class="fig-tri"/><line x1="70" y1="22" x2="70" y2="138" class="fig-linha" style="stroke:var(--c-ortocentro)"/><polyline points="78,138 78,130 70,130" class="fig-reto"/><circle cx="70" cy="138" r="3.2" style="fill:var(--c-ortocentro)" class="fig-ponto"/><text x="66.1" y="15.7" text-anchor="middle" class="fig-vert">A</text><text x="7.2" y="148.3" text-anchor="middle" class="fig-vert">B</text><text x="213.3" y="147.1" text-anchor="middle" class="fig-vert">C</text></svg>
+      <h3>Altura</h3>
+      <p>Sai de um <b>vértice</b> e chega ao lado oposto (ou à reta dele) formando <b>90°</b>. O quadradinho é o símbolo do ângulo reto.</p>
+    </div>
+  </div>
+
+  <div class="cartao alerta-conceito">
+    <div class="alerta-fig"><svg viewBox="0 0 220 160" class="fig" role="img" aria-label="Altura de um triângulo obtusângulo caindo fora do lado, no prolongamento"><polygon points="40,30 80,138 205,138" class="fig-tri"/><line x1="40" y1="138" x2="80" y2="138" class="fig-tracejada"/><line x1="40" y1="30" x2="40" y2="138" class="fig-linha" style="stroke:var(--c-ortocentro)"/><polyline points="48,138 48,130 40,130" class="fig-reto"/><circle cx="40" cy="138" r="3.2" style="fill:var(--c-ortocentro)" class="fig-ponto"/><text x="31.7" y="26.3" text-anchor="middle" class="fig-vert">A</text><text x="72.6" y="152.4" text-anchor="middle" class="fig-vert">B</text><text x="216.2" y="147.2" text-anchor="middle" class="fig-vert">C</text></svg></div>
+    <div>
+      <h3>Cuidado com a altura!</h3>
+      <p>A altura <b>nem sempre fica “em pé”</b> e nem sempre cai dentro do triângulo. Em um triângulo com um ângulo maior que 90°, a altura pode cair <b>fora do lado</b>. Aí é preciso <b>prolongar o lado</b> (a linha tracejada) para encontrar o ângulo de 90°.</p>
+    </div>
+  </div>
+
+  <h2>2. Tipos de triângulo</h2>
+  <p>Durante as investigações, você vai testar se as descobertas valem para <b>todos</b> os tipos de triângulo. Por isso, é bom lembrar os nomes.</p>
+  <div class="dupla-classificacao">
+    <div>
+      <h3>Pelos ângulos</h3>
+      <div class="grade-mini">
+        <figure><svg viewBox="0 0 120 90" class="fig" role="img" aria-label=""><polygon points="60,10 12,80 108,80" class="fig-tri"/></svg><figcaption><b>Acutângulo</b><br>três ângulos menores que 90°</figcaption></figure>
+        <figure><svg viewBox="0 0 120 90" class="fig" role="img" aria-label=""><polygon points="20,10 20,80 108,80" class="fig-tri"/><polyline points="28,80 28,72 20,72" class="fig-reto"/></svg><figcaption><b>Retângulo</b><br>um ângulo de 90°</figcaption></figure>
+        <figure><svg viewBox="0 0 120 90" class="fig" role="img" aria-label=""><polygon points="40,52 6,80 114,80" class="fig-tri"/></svg><figcaption><b>Obtusângulo</b><br>um ângulo maior que 90°</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <h3>Pelos lados</h3>
+      <div class="grade-mini">
+        <figure><svg viewBox="0 0 120 90" class="fig" role="img" aria-label=""><polygon points="60,0.3 14,80 106,80" class="fig-tri"/><line x1="41.3" y1="42.7" x2="32.7" y2="37.7" class="fig-tique"/><line x1="60" y1="75" x2="60" y2="85" class="fig-tique"/><line x1="87.3" y1="37.7" x2="78.7" y2="42.7" class="fig-tique"/></svg><figcaption><b>Equilátero</b><br>três lados iguais</figcaption></figure>
+        <figure><svg viewBox="0 0 120 90" class="fig" role="img" aria-label=""><polygon points="60,8 28,80 92,80" class="fig-tri"/><line x1="49.2" y1="44.7" x2="40" y2="40.6" class="fig-tique"/><line x1="48" y1="47.4" x2="38.8" y2="43.3" class="fig-tique"/><line x1="80" y1="40.6" x2="70.8" y2="44.7" class="fig-tique"/><line x1="81.2" y1="43.3" x2="72" y2="47.4" class="fig-tique"/></svg><figcaption><b>Isósceles</b><br>dois lados iguais</figcaption></figure>
+        <figure><svg viewBox="0 0 120 90" class="fig" role="img" aria-label=""><polygon points="80,12 10,80 112,72" class="fig-tri"/></svg><figcaption><b>Escaleno</b><br>três lados diferentes</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <h2>3. Uma ideia poderosa: lugar geométrico</h2>
+  <p>Um <b>lugar geométrico</b> é o conjunto de <b>todos</b> os pontos que têm a mesma propriedade (e só eles). Duas linhas que você vai usar são lugares geométricos, e isso vai te ajudar a <b>justificar</b> suas descobertas:</p>
+  <div class="grade-lg">
+    <div class="conceito c-borda-o">
+      <svg viewBox="0 0 220 150" class="fig" role="img" aria-label="Ponto P na mediatriz de AB fica à mesma distância de A e de B"><line x1="30" y1="120" x2="190" y2="120" class="fig-lado"/><line x1="110" y1="8" x2="110" y2="142" class="fig-linha" style="stroke:var(--c-circuncentro)"/><polyline points="118,120 118,112 110,112" class="fig-reto"/><line x1="110" y1="30" x2="30" y2="120" class="fig-tracejada"/><line x1="110" y1="30" x2="190" y2="120" class="fig-tracejada"/><line x1="74.7" y1="77.2" x2="67.3" y2="70.6" class="fig-tique"/><line x1="72.7" y1="79.4" x2="65.3" y2="72.8" class="fig-tique"/><line x1="152.7" y1="70.6" x2="145.3" y2="77.2" class="fig-tique"/><line x1="154.7" y1="72.8" x2="147.3" y2="79.4" class="fig-tique"/><line x1="70" y1="115" x2="70" y2="125" class="fig-tique"/><line x1="150" y1="115" x2="150" y2="125" class="fig-tique"/><circle cx="30" cy="120" r="3.2" style="fill:var(--tinta)" class="fig-ponto"/><circle cx="190" cy="120" r="3.2" style="fill:var(--tinta)" class="fig-ponto"/><circle cx="110" cy="30" r="4" style="fill:var(--c-circuncentro)" class="fig-ponto"/><text x="22" y="136" text-anchor="middle" class="fig-txt">A</text><text x="198" y="136" text-anchor="middle" class="fig-txt">B</text><text x="122" y="28" text-anchor="start" class="fig-txt">P</text></svg>
+      <h3>Mediatriz</h3>
+      <p>Qualquer ponto P da mediatriz de AB está <b>à mesma distância de A e de B</b>.</p>
+    </div>
+    <div class="conceito c-borda-i">
+      <svg viewBox="0 0 220 150" class="fig" role="img" aria-label="Ponto P na bissetriz fica à mesma distância dos dois lados do ângulo"><line x1="20" y1="130" x2="205" y2="130" class="fig-lado"/><line x1="20" y1="130" x2="164.8" y2="6.9" class="fig-lado"/><line x1="20" y1="130" x2="203" y2="62.7" class="fig-linha" style="stroke:var(--c-incentro)"/><line x1="137.3" y1="86.9" x2="137.3" y2="130" class="fig-tracejada"/><line x1="137.3" y1="86.9" x2="109.4" y2="54" class="fig-tracejada"/><polyline points="130.3,130 130.3,123 137.3,123" class="fig-reto"/><polyline points="104.1,58.5 108.6,63.9 113.9,59.3" class="fig-reto"/><line x1="142.3" y1="106.9" x2="132.3" y2="106.9" class="fig-tique"/><line x1="142.3" y1="109.9" x2="132.3" y2="109.9" class="fig-tique"/><line x1="120.5" y1="74.8" x2="128.1" y2="68.3" class="fig-tique"/><line x1="118.6" y1="72.5" x2="126.2" y2="66.1" class="fig-tique"/><circle cx="137.3" cy="86.9" r="4" style="fill:var(--c-incentro)" class="fig-ponto"/><text x="149.3" y="90.9" text-anchor="start" class="fig-txt">P</text></svg>
+      <h3>Bissetriz</h3>
+      <p>Qualquer ponto P da bissetriz de um ângulo está <b>à mesma distância dos dois lados</b> do ângulo.</p>
+    </div>
+  </div>
+  <p class="pequeno">Distância de um ponto até um lado é sempre medida pelo caminho mais curto, ou seja, formando 90° com o lado.</p>
+
+  <div class="aviso">
+    <p><b>Combinado?</b> Agora faça o Aquecimento para conferir se essas ideias ficaram claras. Se tiver dúvida, volte aqui quando quiser: esta página fica sempre na aba <b>Conceitos</b>.</p>
+  </div>
+
+  <div class="navegacao">
+    <button type="button" class="btn btn-fantasma" data-ir="inicio">← Início</button>
+    <button type="button" class="btn" data-ir="aquecimento">Próxima: Aquecimento →</button>
+  </div>
+</section>
+
+<!-- ===================== AQUECIMENTO ===================== -->
+<section class="pagina" id="aquecimento" data-titulo="Aquecimento">
+  <p class="etiqueta c-amarelo">Antes de começar</p>
+  <h1 class="titulo-pagina">Aquecimento: o que você já sabe?</h1>
+  <p class="lead">Vamos conferir se as ideias da página <b>Conceitos</b> ficaram claras. Responda e veja o retorno logo abaixo. Se errar, sem problema: volte aos Conceitos e tente de novo.</p>
+
+  <div class="q" data-rotulo="Aquecimento 1: ponto médio">
+    <p class="q-enunciado"><span class="q-num">1</span> O <b>ponto médio</b> de um segmento é…</p>
+    <div class="q-opcoes" data-correta="b">
+      <label><input type="radio" name="aq_1" value="a"> qualquer ponto que está em cima do segmento.</label>
+      <label><input type="radio" name="aq_1" value="b"> o ponto que divide o segmento em duas partes iguais.</label>
+      <label><input type="radio" name="aq_1" value="c"> uma das pontas do segmento.</label>
+    </div>
+    <p class="q-retorno" data-certo="Isso! O ponto médio fica exatamente no meio: as duas partes têm o mesmo tamanho." data-errado="Quase. O ponto médio é o ponto que divide o segmento em duas partes de mesmo tamanho."></p>
+  </div>
+
+  <div class="q" data-rotulo="Aquecimento 2: retas perpendiculares">
+    <p class="q-enunciado"><span class="q-num">2</span> Duas retas são <b>perpendiculares</b> quando…</p>
+    <div class="q-opcoes" data-correta="b">
+      <label><input type="radio" name="aq_2" value="a"> nunca se cruzam.</label>
+      <label><input type="radio" name="aq_2" value="b"> se cruzam formando um ângulo de 90°.</label>
+      <label><input type="radio" name="aq_2" value="c"> se cruzam formando qualquer ângulo.</label>
+    </div>
+    <p class="q-retorno" data-certo="Exato! Perpendiculares formam ângulo reto, de 90°. Retas que nunca se cruzam são paralelas." data-errado="Não é bem isso. Perpendiculares são retas que se cruzam formando um ângulo reto (90°)."></p>
+  </div>
+
+  <div class="q" data-rotulo="Aquecimento 3: bissetriz">
+    <p class="q-enunciado"><span class="q-num">3</span> A <b>bissetriz</b> de um ângulo é a semirreta que…</p>
+    <div class="q-opcoes" data-correta="a">
+      <label><input type="radio" name="aq_3" value="a"> divide o ângulo em dois ângulos iguais.</label>
+      <label><input type="radio" name="aq_3" value="b"> forma 90° com um dos lados do ângulo.</label>
+      <label><input type="radio" name="aq_3" value="c"> passa pelo ponto médio de um lado.</label>
+    </div>
+    <p class="q-retorno" data-certo="Muito bem! “Bi” = dois, “secare” = cortar: a bissetriz corta o ângulo em duas metades iguais." data-errado="Ainda não. A bissetriz divide o ângulo em dois ângulos iguais (“bi” = dois)."></p>
+  </div>
+
+  <div class="q" data-rotulo="Aquecimento 4: triângulo obtusângulo">
+    <p class="q-enunciado"><span class="q-num">4</span> Em um triângulo <b>obtusângulo</b>…</p>
+    <div class="q-opcoes" data-correta="c">
+      <label><input type="radio" name="aq_4" value="a"> os três ângulos são menores que 90°.</label>
+      <label><input type="radio" name="aq_4" value="b"> um dos ângulos é de exatamente 90°.</label>
+      <label><input type="radio" name="aq_4" value="c"> um dos ângulos é maior que 90°.</label>
+    </div>
+    <p class="q-retorno" data-certo="Certo! Obtusângulo tem um ângulo obtuso (maior que 90°). Retângulo tem um de 90° e acutângulo tem os três agudos." data-errado="Repare no nome: obtusângulo tem um ângulo obtuso, ou seja, maior que 90°."></p>
+  </div>
+
+  <div class="q" data-rotulo="Aquecimento 5: equilíbrio do triângulo">
+    <label class="q-enunciado" for="aq_5"><span class="q-num">5</span> Imagine que você quer equilibrar um triângulo de papelão na ponta de um lápis. <b>Onde você colocaria o lápis? Por quê?</b></label>
+    <textarea id="aq_5" name="aq_5" rows="3" placeholder="Escreva o que você pensa. Não existe resposta errada aqui!"></textarea>
+  </div>
+
+  <div class="navegacao">
+    <button type="button" class="btn btn-fantasma" data-ir="conceitos">← Conceitos</button>
+    <button type="button" class="btn" data-ir="baricentro">Próxima: Baricentro →</button>
+  </div>
+</section>
+
+<!-- ===================== BARICENTRO ===================== -->
+<section class="pagina tema-baricentro" id="baricentro" data-titulo="Baricentro" data-quadro="mediana">
+  <p class="etiqueta c-azul">Investigação 1</p>
+  <h1 class="titulo-pagina">Medianas e o Baricentro</h1>
+
+  <div class="definicao">
+    <p><b>Mediana</b> é o segmento que liga um vértice ao <b>ponto médio do lado oposto</b>. Como o triângulo tem 3 vértices, ele tem 3 medianas.</p>
+  </div>
+
+  <h2><span class="passo">Construa</span> as três medianas</h2>
+  <p>Para cada vértice, arraste o ponto vermelho pelo lado oposto até as duas partes do lado ficarem <b>do mesmo tamanho</b>. Quando acertar, a mediana fica fixa.</p>
+  <div class="quadro-host" data-modo="mediana"></div>
+
+  <ul class="checklist" data-checklist="baricentro">
+    <li data-item="concluida">Construí as 3 medianas</li>
+    <li data-item="acutangulo">Testei num triângulo acutângulo</li>
+    <li data-item="retangulo">Testei num triângulo retângulo</li>
+    <li data-item="obtusangulo">Testei num triângulo obtusângulo</li>
+  </ul>
+
+  <h2><span class="passo">Observe e conjecture</span></h2>
+  <div class="bloco-condicional" data-requer="baricentro:concluida" data-aviso="Construa as três medianas para liberar estas perguntas.">
+    <div class="q" data-rotulo="Baricentro 1: o que aconteceu com as medianas">
+      <label class="q-enunciado" for="bar_1"><span class="q-num">1</span> O que aconteceu quando você terminou a terceira mediana?</label>
+      <textarea id="bar_1" name="bar_1" rows="3"></textarea>
+    </div>
+    <div class="q" data-rotulo="Baricentro 2: razão AG e GMa">
+      <label class="q-enunciado" for="bar_2"><span class="q-num">2</span> Marque <b>Mostrar medidas</b> e compare <b>AG</b> com <b>GMₐ</b>. Arraste os vértices e compare de novo. O que você descobriu?</label>
+      <textarea id="bar_2" name="bar_2" rows="3" placeholder="Dica: tente dividir um valor pelo outro."></textarea>
+    </div>
+  </div>
+
+  <div class="bloco-condicional" data-requer="baricentro:testados" data-aviso="Teste os três tipos de triângulo (acutângulo, retângulo e obtusângulo) para liberar estas perguntas.">
+    <div class="q" data-rotulo="Baricentro 3: posição do baricentro">
+      <p class="q-enunciado"><span class="q-num">3</span> Nos seus testes, onde ficou o baricentro G?</p>
+      <div class="q-opcoes">
+        <label><input type="radio" name="bar_3" value="Sempre dentro do triângulo"> Sempre dentro do triângulo.</label>
+        <label><input type="radio" name="bar_3" value="Às vezes fora do triângulo"> Às vezes fora do triângulo.</label>
+        <label><input type="radio" name="bar_3" value="Às vezes em cima de um lado"> Às vezes em cima de um lado.</label>
+      </div>
+    </div>
+    <div class="q" data-rotulo="Baricentro 4: justificativa da posição">
+      <label class="q-enunciado" for="bar_4"><span class="q-num">4</span> <span class="passo-inline">Justifique:</span> por que você acha que o baricentro fica nessa posição? Pense em onde ficam os pontos médios dos lados.</label>
+      <textarea id="bar_4" name="bar_4" rows="3"></textarea>
+    </div>
+  </div>
+
+  <div class="navegacao">
+    <button type="button" class="btn btn-fantasma" data-ir="aquecimento">← Aquecimento</button>
+    <button type="button" class="btn" data-ir="incentro">Próxima: Incentro →</button>
+  </div>
+</section>
+
+<!-- ===================== INCENTRO ===================== -->
+<section class="pagina tema-incentro" id="incentro" data-titulo="Incentro" data-quadro="bissetriz">
+  <p class="etiqueta c-verde">Investigação 2</p>
+  <h1 class="titulo-pagina">Bissetrizes e o Incentro</h1>
+
+  <div class="definicao">
+    <p><b>Bissetriz interna</b> é o segmento que sai de um vértice e <b>divide o ângulo desse vértice em dois ângulos iguais</b>, até encontrar o lado oposto.</p>
+  </div>
+
+  <h2><span class="passo">Construa</span> as três bissetrizes</h2>
+  <p>Para cada vértice, arraste o ponto vermelho pelo lado oposto até os dois ângulos (laranja e azul) ficarem <b>iguais</b>.</p>
+  <div class="quadro-host" data-modo="bissetriz"></div>
+
+  <ul class="checklist" data-checklist="incentro">
+    <li data-item="concluida">Construí as 3 bissetrizes</li>
+    <li data-item="acutangulo">Testei num triângulo acutângulo</li>
+    <li data-item="retangulo">Testei num triângulo retângulo</li>
+    <li data-item="obtusangulo">Testei num triângulo obtusângulo</li>
+  </ul>
+
+  <h2><span class="passo">Observe e conjecture</span></h2>
+  <div class="bloco-condicional" data-requer="incentro:concluida" data-aviso="Construa as três bissetrizes para liberar estas perguntas.">
+    <div class="q" data-rotulo="Incentro 1: o que aconteceu com as bissetrizes">
+      <label class="q-enunciado" for="inc_1"><span class="q-num">1</span> O que aconteceu com as três bissetrizes? Isso lembra algo que aconteceu com as medianas?</label>
+      <textarea id="inc_1" name="inc_1" rows="3"></textarea>
+    </div>
+    <div class="q" data-rotulo="Incentro 2: distâncias até os lados">
+      <label class="q-enunciado" for="inc_2"><span class="q-num">2</span> Marque <b>Mostrar medidas</b> e <b>Mostrar circunferência</b>. O que você percebe sobre a distância do incentro I até cada um dos três lados?</label>
+      <textarea id="inc_2" name="inc_2" rows="3"></textarea>
+    </div>
+  </div>
+
+  <div class="bloco-condicional" data-requer="incentro:testados" data-aviso="Teste os três tipos de triângulo para liberar estas perguntas.">
+    <div class="q" data-rotulo="Incentro 3: posição do incentro">
+      <p class="q-enunciado"><span class="q-num">3</span> Nos seus testes, onde ficou o incentro I?</p>
+      <div class="q-opcoes">
+        <label><input type="radio" name="inc_3" value="Sempre dentro do triângulo"> Sempre dentro do triângulo.</label>
+        <label><input type="radio" name="inc_3" value="Às vezes fora do triângulo"> Às vezes fora do triângulo.</label>
+        <label><input type="radio" name="inc_3" value="Às vezes em cima de um lado"> Às vezes em cima de um lado.</label>
+      </div>
+    </div>
+    <div class="q" data-rotulo="Incentro 4: justificativa da circunferência inscrita">
+      <label class="q-enunciado" for="inc_4"><span class="q-num">4</span> <span class="passo-inline">Justifique:</span> todo ponto da bissetriz de um ângulo está <b>à mesma distância dos dois lados</b> desse ângulo. Use essa ideia para explicar por que a circunferência com centro em I toca os três lados do triângulo.</label>
+      <textarea id="inc_4" name="inc_4" rows="4"></textarea>
+    </div>
+  </div>
+
+  <div class="navegacao">
+    <button type="button" class="btn btn-fantasma" data-ir="baricentro">← Baricentro</button>
+    <button type="button" class="btn" data-ir="circuncentro">Próxima: Circuncentro →</button>
+  </div>
+</section>
+
+<!-- ===================== CIRCUNCENTRO ===================== -->
+<section class="pagina tema-circuncentro" id="circuncentro" data-titulo="Circuncentro" data-quadro="mediatriz">
+  <p class="etiqueta c-vermelho">Investigação 3</p>
+  <h1 class="titulo-pagina">Mediatrizes e o Circuncentro</h1>
+
+  <div class="definicao">
+    <p><b>Mediatriz</b> de um lado é a reta que passa pelo <b>ponto médio</b> desse lado e é <b>perpendicular</b> a ele (forma 90°). Repare: a mediatriz não precisa passar por nenhum vértice!</p>
+  </div>
+
+  <h2><span class="passo">Construa</span> as três mediatrizes</h2>
+  <p>Para cada lado, faça em duas etapas: <b>1)</b> arraste o ponto vermelho até o ponto médio do lado; <b>2)</b> gire a reta pelo botão ⟳ até ela formar <b>90°</b> com o lado.</p>
+  <div class="quadro-host" data-modo="mediatriz"></div>
+
+  <ul class="checklist" data-checklist="circuncentro">
+    <li data-item="concluida">Construí as 3 mediatrizes</li>
+    <li data-item="acutangulo">Testei num triângulo acutângulo</li>
+    <li data-item="retangulo">Testei num triângulo retângulo</li>
+    <li data-item="obtusangulo">Testei num triângulo obtusângulo</li>
+  </ul>
+
+  <h2><span class="passo">Observe e conjecture</span></h2>
+  <div class="bloco-condicional" data-requer="circuncentro:concluida" data-aviso="Construa as três mediatrizes para liberar estas perguntas.">
+    <div class="q" data-rotulo="Circuncentro 1: distâncias até os vértices">
+      <label class="q-enunciado" for="cir_1"><span class="q-num">1</span> Marque <b>Mostrar medidas</b> e <b>Mostrar circunferência</b>. O que você percebe sobre a distância do circuncentro O até os três <b>vértices</b>?</label>
+      <textarea id="cir_1" name="cir_1" rows="3"></textarea>
+    </div>
+  </div>
+
+  <div class="bloco-condicional" data-requer="circuncentro:testados" data-aviso="Teste os três tipos de triângulo para liberar estas perguntas.">
+    <div class="q" data-rotulo="Circuncentro 2: posição por tipo de triângulo">
+      <p class="q-enunciado"><span class="q-num">2</span> Complete: onde fica o circuncentro O em cada tipo de triângulo?</p>
+      <div class="tabela-selects">
+        <label>No acutângulo
+          <select name="cir_2a" data-rotulo="Circuncentro 2: posição no acutângulo">
+            <option value="">escolha…</option><option>dentro do triângulo</option><option>em cima de um lado</option><option>fora do triângulo</option>
+          </select></label>
+        <label>No retângulo
+          <select name="cir_2b" data-rotulo="Circuncentro 2: posição no retângulo">
+            <option value="">escolha…</option><option>dentro do triângulo</option><option>em cima de um lado</option><option>fora do triângulo</option>
+          </select></label>
+        <label>No obtusângulo
+          <select name="cir_2c" data-rotulo="Circuncentro 2: posição no obtusângulo">
+            <option value="">escolha…</option><option>dentro do triângulo</option><option>em cima de um lado</option><option>fora do triângulo</option>
+          </select></label>
+      </div>
+    </div>
+    <div class="q" data-rotulo="Circuncentro 3: justificativa da circunferência circunscrita">
+      <label class="q-enunciado" for="cir_3"><span class="q-num">3</span> <span class="passo-inline">Justifique:</span> todo ponto da mediatriz de um segmento está <b>à mesma distância das duas pontas</b> do segmento. Use essa ideia para explicar por que a circunferência com centro em O passa pelos três vértices.</label>
+      <textarea id="cir_3" name="cir_3" rows="4"></textarea>
+    </div>
+  </div>
+
+  <div class="navegacao">
+    <button type="button" class="btn btn-fantasma" data-ir="incentro">← Incentro</button>
+    <button type="button" class="btn" data-ir="ortocentro">Próxima: Ortocentro →</button>
+  </div>
+</section>
+
+<!-- ===================== ORTOCENTRO ===================== -->
+<section class="pagina tema-ortocentro" id="ortocentro" data-titulo="Ortocentro" data-quadro="altura">
+  <p class="etiqueta c-laranja">Investigação 4</p>
+  <h1 class="titulo-pagina">Alturas e o Ortocentro</h1>
+
+  <div class="definicao">
+    <p><b>Altura</b> é o segmento que sai de um vértice e chega à <b>reta do lado oposto</b> formando <b>90°</b> com ela. Atenção: a altura não precisa ser “em pé”. Use o botão <b>⟳ Girar</b> e veja o triângulo em outras posições.</p>
+  </div>
+
+  <h2><span class="passo">Construa</span> as três alturas</h2>
+  <p>Para cada vértice, arraste o ponto vermelho pela reta do lado oposto até o ângulo marcado ficar com <b>90°</b>. Em alguns triângulos, o ponto vai precisar <b>sair do lado</b>: a linha tracejada mostra o prolongamento.</p>
+  <div class="quadro-host" data-modo="altura"></div>
+
+  <ul class="checklist" data-checklist="ortocentro">
+    <li data-item="concluida">Construí as 3 alturas</li>
+    <li data-item="acutangulo">Testei num triângulo acutângulo</li>
+    <li data-item="retangulo">Testei num triângulo retângulo</li>
+    <li data-item="obtusangulo">Testei num triângulo obtusângulo</li>
+  </ul>
+
+  <h2><span class="passo">Observe e conjecture</span></h2>
+  <div class="bloco-condicional" data-requer="ortocentro:concluida" data-aviso="Construa as três alturas para liberar estas perguntas.">
+    <div class="q" data-rotulo="Ortocentro 1: o que aconteceu com as alturas">
+      <label class="q-enunciado" for="ort_1"><span class="q-num">1</span> O que aconteceu com as três alturas? Foi mais fácil ou mais difícil que as outras construções? Por quê?</label>
+      <textarea id="ort_1" name="ort_1" rows="3"></textarea>
+    </div>
+  </div>
+
+  <div class="bloco-condicional" data-requer="ortocentro:testados" data-aviso="Teste os três tipos de triângulo para liberar estas perguntas.">
+    <div class="q" data-rotulo="Ortocentro 2: posição por tipo de triângulo">
+      <p class="q-enunciado"><span class="q-num">2</span> Complete: onde fica o ortocentro H em cada tipo de triângulo?</p>
+      <div class="tabela-selects">
+        <label>No acutângulo
+          <select name="ort_2a" data-rotulo="Ortocentro 2: posição no acutângulo">
+            <option value="">escolha…</option><option>dentro do triângulo</option><option>em um vértice</option><option>fora do triângulo</option>
+          </select></label>
+        <label>No retângulo
+          <select name="ort_2b" data-rotulo="Ortocentro 2: posição no retângulo">
+            <option value="">escolha…</option><option>dentro do triângulo</option><option>em um vértice</option><option>fora do triângulo</option>
+          </select></label>
+        <label>No obtusângulo
+          <select name="ort_2c" data-rotulo="Ortocentro 2: posição no obtusângulo">
+            <option value="">escolha…</option><option>dentro do triângulo</option><option>em um vértice</option><option>fora do triângulo</option>
+          </select></label>
+      </div>
+    </div>
+    <div class="q" data-rotulo="Ortocentro 3: triângulo retângulo">
+      <label class="q-enunciado" for="ort_3"><span class="q-num">3</span> <span class="passo-inline">Justifique:</span> no triângulo retângulo, por que o ortocentro fica exatamente no vértice do ângulo reto? (Dica: olhe para os dois lados que formam o ângulo de 90°.)</label>
+      <textarea id="ort_3" name="ort_3" rows="4"></textarea>
+    </div>
+  </div>
+
+  <div class="navegacao">
+    <button type="button" class="btn btn-fantasma" data-ir="circuncentro">← Circuncentro</button>
+    <button type="button" class="btn" data-ir="bico">Próxima: BICO →</button>
+  </div>
+</section>
+
+<!-- ===================== BICO ===================== -->
+<section class="pagina tema-bico" id="bico" data-titulo="BICO">
+  <p class="etiqueta c-bico">Caso especial</p>
+  <h1 class="titulo-pagina">BICO: quando os quatro pontos se encontram</h1>
+
+  <div class="definicao">
+    <p>Até agora você investigou cada ponto notável separado. E se colocarmos os quatro no <b>mesmo triângulo</b>? Aqui aparecem juntos o <b class="cor-g">Baricentro (G)</b>, o <b class="cor-i">Incentro (I)</b>, o <b class="cor-o">Circuncentro (O)</b> e o <b class="cor-h">Ortocentro (H)</b>. As iniciais formam a palavra <span class="bico-sigla"><span class="cor-g">B</span><span class="cor-i">I</span><span class="cor-o">C</span><span class="cor-h">O</span></span>.</p>
+  </div>
+
+  <h2><span class="passo">Desafio</span> junte os quatro pontos</h2>
+  <p>Arraste os vértices A, B e C e tente fazer os quatro pontos ficarem <b>no mesmo lugar</b>. Use o placar abaixo do quadro: quanto menor a distância, mais perto você está. Dica: comece pelo triângulo <b>isósceles</b> e ajuste só um vértice.</p>
+  <div class="quadro-host-bico"></div>
+
+  <ul class="checklist" data-checklist-bico>
+    <li data-item="isosceles">Observei um triângulo isósceles</li>
+    <li data-item="achou">Juntei os quatro pontos em um só</li>
+  </ul>
+
+  <h2><span class="passo">Observe e conjecture</span></h2>
+  <div class="bloco-condicional" data-requer="bico:isosceles" data-aviso="Clique em “Isósceles” (ou arraste até formar um) para liberar esta pergunta.">
+    <div class="q" data-rotulo="BICO 1: pontos no isósceles">
+      <p class="q-enunciado"><span class="q-num">1</span> No triângulo isósceles, o que acontece com os quatro pontos notáveis?</p>
+      <div class="q-opcoes" data-correta="b">
+        <label><input type="radio" name="bico_1" value="a"> Ficam espalhados, sem nenhum padrão.</label>
+        <label><input type="radio" name="bico_1" value="b"> Ficam todos em cima de uma mesma reta, o eixo de simetria.</label>
+        <label><input type="radio" name="bico_1" value="c"> Ficam sempre fora do triângulo.</label>
+      </div>
+      <p class="q-retorno" data-certo="Isso! No isósceles, a mediana, a bissetriz, a mediatriz e a altura que chegam à base são a mesma linha: o eixo de simetria. Por isso os quatro pontos ficam alinhados sobre ele." data-errado="Olhe de novo para o quadro com o triângulo isósceles: repare na linha tracejada que divide o triângulo em duas metades iguais."></p>
+    </div>
+  </div>
+
+  <div class="bloco-condicional" data-requer="bico:achou" data-aviso="Junte os quatro pontos no quadro para liberar estas perguntas.">
+    <div class="q" data-rotulo="BICO 2: que triângulo junta os quatro pontos">
+      <label class="q-enunciado" for="bico_2"><span class="q-num">2</span> Que tipo de triângulo você formou quando os quatro pontos se juntaram? Como são os lados e os ângulos dele?</label>
+      <textarea id="bico_2" name="bico_2" rows="3"></textarea>
+    </div>
+    <div class="q" data-rotulo="BICO 3: justificativa do equilátero">
+      <label class="q-enunciado" for="bico_3"><span class="q-num">3</span> <span class="passo-inline">Justifique:</span> marque as quatro famílias de linhas no quadro. No triângulo equilátero, a mediana, a bissetriz, a mediatriz e a altura de um mesmo lado são <b>a mesma linha</b>. Por que isso faz os quatro pontos virarem um só?</label>
+      <textarea id="bico_3" name="bico_3" rows="4"></textarea>
+    </div>
+  </div>
+
+  <details class="curiosidade">
+    <summary>⭐ Curiosidade: a reta de Euler</summary>
+    <p>Depois de juntar os pontos, aparece no quadro a opção <b>reta de Euler</b>. Faça o triângulo voltar a ser escaleno e ligue essa opção: o <b>baricentro</b>, o <b>circuncentro</b> e o <b>ortocentro</b> ficam <b>sempre alinhados</b>, em qualquer triângulo! Quem descobriu isso foi o matemático suíço Leonhard Euler, no século XVIII. O incentro, em geral, fica fora dessa reta.</p>
+  </details>
+
+  <div class="navegacao">
+    <button type="button" class="btn btn-fantasma" data-ir="ortocentro">← Ortocentro</button>
+    <button type="button" class="btn" data-ir="juntando">Próxima: Juntando tudo →</button>
+  </div>
+</section>
+
+<!-- ===================== JUNTANDO TUDO ===================== -->
+<section class="pagina tema-juntando" id="juntando" data-titulo="Juntando tudo">
+  <p class="etiqueta c-roxo">Síntese</p>
+  <h1 class="titulo-pagina">Juntando tudo</h1>
+
+  <h2>1. Organize suas descobertas</h2>
+  <p>Complete a tabela com o que você investigou. Depois clique em <b>Conferir</b>.</p>
+  <div class="tabela-resumo-wrap">
+    <table class="tabela-resumo">
+      <thead><tr><th>Ponto notável</th><th>É o encontro das…</th><th>Pode ficar fora do triângulo?</th></tr></thead>
+      <tbody>
+        <tr data-linha="baricentro">
+          <td><span class="bolinha c-azul"></span> Baricentro (G)</td>
+          <td><select name="res_bar_linhas" data-rotulo="Resumo: baricentro é o encontro das" data-certa="medianas"><option value="">escolha…</option><option>medianas</option><option>bissetrizes</option><option>mediatrizes</option><option>alturas</option></select></td>
+          <td><select name="res_bar_fora" data-rotulo="Resumo: baricentro pode ficar fora?" data-certa="não"><option value="">escolha…</option><option>sim</option><option>não</option></select></td>
+        </tr>
+        <tr data-linha="incentro">
+          <td><span class="bolinha c-verde"></span> Incentro (I)</td>
+          <td><select name="res_inc_linhas" data-rotulo="Resumo: incentro é o encontro das" data-certa="bissetrizes"><option value="">escolha…</option><option>medianas</option><option>bissetrizes</option><option>mediatrizes</option><option>alturas</option></select></td>
+          <td><select name="res_inc_fora" data-rotulo="Resumo: incentro pode ficar fora?" data-certa="não"><option value="">escolha…</option><option>sim</option><option>não</option></select></td>
+        </tr>
+        <tr data-linha="circuncentro">
+          <td><span class="bolinha c-vermelho"></span> Circuncentro (O)</td>
+          <td><select name="res_cir_linhas" data-rotulo="Resumo: circuncentro é o encontro das" data-certa="mediatrizes"><option value="">escolha…</option><option>medianas</option><option>bissetrizes</option><option>mediatrizes</option><option>alturas</option></select></td>
+          <td><select name="res_cir_fora" data-rotulo="Resumo: circuncentro pode ficar fora?" data-certa="sim"><option value="">escolha…</option><option>sim</option><option>não</option></select></td>
+        </tr>
+        <tr data-linha="ortocentro">
+          <td><span class="bolinha c-laranja"></span> Ortocentro (H)</td>
+          <td><select name="res_ort_linhas" data-rotulo="Resumo: ortocentro é o encontro das" data-certa="alturas"><option value="">escolha…</option><option>medianas</option><option>bissetrizes</option><option>mediatrizes</option><option>alturas</option></select></td>
+          <td><select name="res_ort_fora" data-rotulo="Resumo: ortocentro pode ficar fora?" data-certa="sim"><option value="">escolha…</option><option>sim</option><option>não</option></select></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="linha-botoes">
+    <button type="button" class="btn btn-secundario" id="btn-conferir">Conferir tabela</button>
+    <p class="retorno-tabela" id="retorno-tabela" aria-live="polite"></p>
+  </div>
+
+  <h2>2. Desafio: o posto de saúde</h2>
+  <div class="definicao">
+    <p>A prefeitura quer construir um <b>posto de saúde</b> que fique <b>à mesma distância</b> dos três bairros: Vila Azul, Jardim Verde e Morro Alto. Onde ele deve ficar?</p>
+  </div>
+  <div class="quadro-host-mapa"></div>
+
+  <div class="bloco-condicional" data-requer="mapa:achou" data-aviso="Encontre o lugar do posto de saúde no mapa para liberar estas perguntas.">
+    <div class="q" data-rotulo="Desafio: qual ponto notável">
+      <p class="q-enunciado"><span class="q-num">1</span> Se os três bairros fossem os vértices de um triângulo, o lugar do posto seria qual ponto notável?</p>
+      <div class="q-opcoes" data-correta="circuncentro">
+        <label><input type="radio" name="des_1" value="baricentro"> Baricentro</label>
+        <label><input type="radio" name="des_1" value="incentro"> Incentro</label>
+        <label><input type="radio" name="des_1" value="circuncentro"> Circuncentro</label>
+        <label><input type="radio" name="des_1" value="ortocentro"> Ortocentro</label>
+      </div>
+      <p class="q-retorno" data-certo="Isso! O circuncentro está à mesma distância dos três vértices. Marque “Mostrar as mediatrizes” no mapa para conferir." data-errado="Pense de novo: qual ponto ficava à mesma distância dos três vértices? Volte à Investigação 3 se precisar."></p>
+    </div>
+    <div class="q" data-rotulo="Desafio: justificativa">
+      <label class="q-enunciado" for="des_2"><span class="q-num">2</span> <span class="passo-inline">Justifique:</span> explique para a prefeitura, com suas palavras, por que esse ponto resolve o problema.</label>
+      <textarea id="des_2" name="des_2" rows="3"></textarea>
+    </div>
+  </div>
+
+  <h2>3. Mão na massa <span class="opcional">(opcional)</span></h2>
+  <div class="definicao">
+    <p>Recorte um triângulo qualquer em papelão. Marque o ponto médio de cada lado com a régua e trace as três medianas. Agora tente <b>equilibrar o triângulo na ponta de um lápis</b> sobre o baricentro.</p>
+  </div>
+  <div class="q" data-rotulo="Mão na massa: o que aconteceu">
+    <label class="q-enunciado" for="mao_1">O que aconteceu? Compare com o que você respondeu na questão 5 do Aquecimento.</label>
+    <textarea id="mao_1" name="mao_1" rows="3"></textarea>
+  </div>
+
+  <div class="navegacao">
+    <button type="button" class="btn btn-fantasma" data-ir="bico">← BICO</button>
+    <button type="button" class="btn" data-ir="fixacao">Próxima: Fixação →</button>
+  </div>
+</section>
+
+<!-- ===================== FIXAÇÃO ===================== -->
+<section class="pagina tema-fixacao" id="fixacao" data-titulo="Fixação">
+  <p class="etiqueta c-turquesa">Pratique</p>
+  <h1 class="titulo-pagina">Exercícios de fixação</h1>
+  <p class="lead">Agora é hora de usar o que você descobriu. Em cada exercício: escreva a resposta, clique em <b>Conferir</b> e conte <b>como você pensou</b>. Se travar, peça uma dica. Depois de 2 tentativas, a resolução fica disponível.</p>
+  <p class="niveis"><span class="nivel">★</span> básico &nbsp; <span class="nivel">★★</span> médio &nbsp; <span class="nivel">★★★</span> desafio</p>
+
+  <!-- 1 -->
+  <div class="exercicio">
+    <h2 class="ex-titulo"><span class="q-num">1</span> Quem pode estar onde? <span class="nivel">★</span></h2>
+    <p>Pense nos quatro pontos notáveis e no que você viu nas investigações.</p>
+    <div class="q" data-rotulo="Fixação 1a: pontos que podem ser externos">
+      <p class="q-enunciado">a) Quais pontos notáveis <b>podem ficar fora</b> do triângulo?</p>
+      <div class="q-opcoes" data-correta="b">
+        <label><input type="radio" name="fix_1a" value="a"> O baricentro e o incentro.</label>
+        <label><input type="radio" name="fix_1a" value="b"> O circuncentro e o ortocentro.</label>
+        <label><input type="radio" name="fix_1a" value="c"> Só o ortocentro.</label>
+        <label><input type="radio" name="fix_1a" value="d"> Todos os quatro.</label>
+      </div>
+      <p class="q-retorno" data-certo="Isso! No obtusângulo, o circuncentro e o ortocentro ficam fora. O baricentro e o incentro ficam sempre dentro." data-errado="Lembre do triângulo obtusângulo nas investigações: quais pontos “escaparam” do triângulo?"></p>
+    </div>
+    <div class="q" data-rotulo="Fixação 1b: ponto que pode ser ponto médio de um lado">
+      <p class="q-enunciado">b) Qual ponto notável pode ser o <b>ponto médio de um lado</b>?</p>
+      <div class="q-opcoes" data-correta="c">
+        <label><input type="radio" name="fix_1b" value="a"> Baricentro</label>
+        <label><input type="radio" name="fix_1b" value="b"> Incentro</label>
+        <label><input type="radio" name="fix_1b" value="c"> Circuncentro</label>
+        <label><input type="radio" name="fix_1b" value="d"> Ortocentro</label>
+      </div>
+      <p class="q-retorno" data-certo="Certo! No triângulo retângulo, o circuncentro fica no ponto médio da hipotenusa." data-errado="Volte à Investigação 3: onde ficou o circuncentro no triângulo retângulo?"></p>
+    </div>
+    <div class="q" data-rotulo="Fixação 1c: ponto que pode ser vértice">
+      <p class="q-enunciado">c) Qual ponto notável pode ser um <b>vértice</b> do triângulo?</p>
+      <div class="q-opcoes" data-correta="d">
+        <label><input type="radio" name="fix_1c" value="a"> Baricentro</label>
+        <label><input type="radio" name="fix_1c" value="b"> Incentro</label>
+        <label><input type="radio" name="fix_1c" value="c"> Circuncentro</label>
+        <label><input type="radio" name="fix_1c" value="d"> Ortocentro</label>
+      </div>
+      <p class="q-retorno" data-certo="Exato! No triângulo retângulo, o ortocentro é o vértice do ângulo reto." data-errado="Volte à Investigação 4: onde ficou o ortocentro no triângulo retângulo?"></p>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="exercicio q" data-rotulo="Fixação 2">
+    <h2 class="ex-titulo"><span class="q-num">2</span> Medindo a mediana <span class="nivel">★</span></h2>
+    <div class="ex-corpo">
+      <figure class="ex-fig"><svg viewBox="0 0 220 160" class="fig" role="img" aria-label="Triângulo ABC com a mediana AM e o baricentro G"><polygon points="90,26 15,140 205,140" class="fig-tri"/><line x1="90" y1="26" x2="110" y2="140" class="fig-linha" style="stroke:var(--c-baricentro)"/><line x1="62.5" y1="135" x2="62.5" y2="145" class="fig-tique"/><line x1="157.5" y1="135" x2="157.5" y2="145" class="fig-tique"/><circle cx="110" cy="140" r="3.2" style="fill:var(--c-baricentro)" class="fig-ponto"/><circle cx="103.3" cy="102" r="4.5" style="fill:var(--c-baricentro)" class="fig-ponto"/><text x="113.3" y="104" text-anchor="start" class="fig-txt" style="fill:var(--c-baricentro)">G</text><text x="110" y="156" text-anchor="middle" class="fig-txt">M</text><text x="87.9" y="19.2" text-anchor="middle" class="fig-vert">A</text><text x="4" y="149.7" text-anchor="middle" class="fig-vert">B</text><text x="216.2" y="149.2" text-anchor="middle" class="fig-vert">C</text></svg></figure>
+      <div>
+        <p>No triângulo ABC, AM é uma mediana e G é o baricentro. Se a mediana <b>AM mede 18 cm</b>, quanto mede o segmento <b>AG</b>?</p>
+        <div class="ex-resposta">
+          <label>AG = <input type="text" name="fix_2" data-gabarito="12" data-rotulo="Fixação 2: AG (cm)" inputmode="decimal" class="campo-resposta" autocomplete="off"> cm</label>
+          <button type="button" class="btn-mini btn-conferir" data-conferir="fix_2">Conferir</button>
+        </div>
+        <p class="ex-retorno" data-para="fix_2" aria-live="polite"></p>
+        <details class="dica"><summary>Preciso de uma dica</summary><p>Lembra da Investigação 1, com “Mostrar medidas”? O baricentro divide cada mediana em duas partes, e uma é o <b>dobro</b> da outra.</p></details>
+        <div class="resolucao" data-para="fix_2" hidden><p><b>Resolução:</b> O baricentro divide a mediana em 3 partes iguais: 2 ficam entre o vértice e G, e 1 fica entre G e o ponto médio. Cada parte mede 18 ÷ 3 = 6 cm. Logo, <b>AG = 2 × 6 = 12 cm</b> (e GM = 6 cm).</p></div>
+      </div>
+    </div>
+    <label class="q-enunciado" for="fix_2_r">Como você pensou?</label>
+    <textarea id="fix_2_r" name="fix_2_r" rows="2" data-rotulo="Fixação 2: raciocínio"></textarea>
+  </div>
+
+  <!-- 3 -->
+  <div class="exercicio q" data-rotulo="Fixação 3">
+    <h2 class="ex-titulo"><span class="q-num">3</span> A mediana da hipotenusa <span class="nivel">★★</span></h2>
+    <div class="ex-corpo">
+      <figure class="ex-fig"><svg viewBox="0 0 230 160" class="fig" role="img" aria-label="Triângulo retângulo em B, hipotenusa AC de 20 cm e mediana BM"><polygon points="25,20 25,140 205,140" class="fig-tri"/><polyline points="33,140 33,132 25,132" class="fig-reto"/><line x1="25" y1="140" x2="115" y2="80" class="fig-linha" style="stroke:var(--c-circuncentro)"/><line x1="72.8" y1="45.8" x2="67.2" y2="54.2" class="fig-tique"/><line x1="162.8" y1="105.8" x2="157.2" y2="114.2" class="fig-tique"/><circle cx="115" cy="80" r="3.2" style="fill:var(--c-circuncentro)" class="fig-ponto"/><text x="123" y="72" text-anchor="start" class="fig-txt">M</text><text x="17.8" y="15.4" text-anchor="middle" class="fig-vert">A</text><text x="15" y="151.7" text-anchor="middle" class="fig-vert">B</text><text x="216.4" y="148.8" text-anchor="middle" class="fig-vert">C</text><text x="170.2" y="96.8" text-anchor="start" class="fig-medida">20 cm</text></svg></figure>
+      <div>
+        <p>O triângulo ABC é retângulo em B e a hipotenusa <b>AC mede 20 cm</b>. M é o ponto médio de AC. Quanto mede a mediana <b>BM</b>?</p>
+        <div class="ex-resposta">
+          <label>BM = <input type="text" name="fix_3" data-gabarito="10" data-rotulo="Fixação 3: BM (cm)" inputmode="decimal" class="campo-resposta" autocomplete="off"> cm</label>
+          <button type="button" class="btn-mini btn-conferir" data-conferir="fix_3">Conferir</button>
+        </div>
+        <p class="ex-retorno" data-para="fix_3" aria-live="polite"></p>
+        <details class="dica"><summary>Preciso de uma dica</summary><p>Na Investigação 3, onde ficou o <b>circuncentro</b> do triângulo retângulo? E o que você descobriu sobre a distância do circuncentro até os três vértices?</p></details>
+        <div class="resolucao" data-para="fix_3" hidden><p><b>Resolução:</b> No triângulo retângulo, o circuncentro é o ponto médio da hipotenusa, ou seja, é o ponto M. O circuncentro está à mesma distância dos três vértices: MA = MC = MB. Como MA = 20 ÷ 2 = 10 cm, temos <b>BM = 10 cm</b>.</p></div>
+      </div>
+    </div>
+    <label class="q-enunciado" for="fix_3_r">Como você pensou?</label>
+    <textarea id="fix_3_r" name="fix_3_r" rows="2" data-rotulo="Fixação 3: raciocínio"></textarea>
+  </div>
+
+  <!-- 4 -->
+  <div class="exercicio q" data-rotulo="Fixação 4">
+    <h2 class="ex-titulo"><span class="q-num">4</span> Encontrando o baricentro escondido <span class="nivel">★★★</span></h2>
+    <div class="ex-corpo">
+      <figure class="ex-fig"><svg viewBox="0 0 230 160" class="fig" role="img" aria-label="Triângulo retângulo em B; R é ponto médio de AB, RS paralelo a BC, T é o encontro de BS e CR"><polygon points="205,140 25,140 25,25" class="fig-tri"/><polyline points="33,140 33,132 25,132" class="fig-reto"/><line x1="115" y1="140" x2="115" y2="82.5" class="fig-lado"/><line x1="25" y1="140" x2="115" y2="82.5" class="fig-linha" style="stroke:var(--c-baricentro)"/><line x1="25" y1="25" x2="115" y2="140" class="fig-linha" style="stroke:var(--c-baricentro)"/><line x1="70" y1="135" x2="70" y2="145" class="fig-tique"/><line x1="160" y1="135" x2="160" y2="145" class="fig-tique"/><circle cx="115" cy="140" r="3.2" style="fill:var(--tinta)" class="fig-ponto"/><circle cx="115" cy="82.5" r="3.2" style="fill:var(--tinta)" class="fig-ponto"/><circle cx="85" cy="101.7" r="4.5" style="fill:var(--c-baricentro)" class="fig-ponto"/><text x="115" y="156" text-anchor="middle" class="fig-txt">R</text><text x="123" y="76.5" text-anchor="start" class="fig-txt">S</text><text x="79" y="93.7" text-anchor="end" class="fig-txt" style="fill:var(--c-baricentro)">T</text><text x="15" y="154" text-anchor="middle" class="fig-txt">B</text><text x="213" y="154" text-anchor="middle" class="fig-txt">A</text><text x="15" y="25" text-anchor="middle" class="fig-txt">C</text></svg></figure>
+      <div>
+        <p>O triângulo ABC é retângulo em B. O ponto R é o ponto médio de AB, e o segmento RS é <b>paralelo</b> ao lado BC. Os segmentos BS e CR se cortam em T. Sabendo que <b>AC = 60 cm</b>, calcule a medida de <b>TS</b>.</p>
+        <div class="ex-resposta">
+          <label>TS = <input type="text" name="fix_4" data-gabarito="10" data-rotulo="Fixação 4: TS (cm)" inputmode="decimal" class="campo-resposta" autocomplete="off"> cm</label>
+          <button type="button" class="btn-mini btn-conferir" data-conferir="fix_4">Conferir</button>
+        </div>
+        <p class="ex-retorno" data-para="fix_4" aria-live="polite"></p>
+        <details class="dica"><summary>Preciso de uma dica</summary><p>1) Se R é o meio de AB e RS é paralelo a BC, então S também é o <b>meio</b> de AC. 2) Então BS e CR são medianas, e T é o… 3) Use o exercício 3 para achar BS.</p></details>
+        <div class="resolucao" data-para="fix_4" hidden><p><b>Resolução:</b> Como R é o ponto médio de AB e RS ∥ BC, S é o ponto médio de AC. Então BS e CR são medianas, e T é o <b>baricentro</b>. BS é a mediana relativa à hipotenusa, então BS = 60 ÷ 2 = 30 cm (como no exercício 3). O baricentro divide a mediana na razão 2 para 1, então <b>TS = 30 ÷ 3 = 10 cm</b>.</p></div>
+      </div>
+    </div>
+    <label class="q-enunciado" for="fix_4_r">Como você pensou?</label>
+    <textarea id="fix_4_r" name="fix_4_r" rows="2" data-rotulo="Fixação 4: raciocínio"></textarea>
+  </div>
+
+  <!-- 5 -->
+  <div class="exercicio q" data-rotulo="Fixação 5">
+    <h2 class="ex-titulo"><span class="q-num">5</span> O ângulo entre duas bissetrizes <span class="nivel">★★</span></h2>
+    <div class="ex-corpo">
+      <figure class="ex-fig"><svg viewBox="0 0 230 160" class="fig" role="img" aria-label="Triângulo retângulo em A com as bissetrizes de B e C se encontrando em M"><polygon points="40,20 40,140 205,140" class="fig-tri"/><polyline points="40,28 48,28 48,20" class="fig-reto"/><line x1="40" y1="140" x2="80.5" y2="99.5" class="fig-linha" style="stroke:var(--c-incentro)"/><line x1="205" y1="140" x2="80.5" y2="99.5" class="fig-linha" style="stroke:var(--c-incentro)"/><path d="M40 118 A22 22 0 0 1 55.6 124.4" class="fig-arco" style="stroke:var(--c-incentro)" /><path d="M58.4 121.6 A26 26 0 0 1 66 140" class="fig-arco" style="stroke:var(--c-incentro)" /><path d="M175 140 A30 30 0 0 1 176.5 130.7" class="fig-arco" style="stroke:var(--c-incentro)" /><path d="M172.7 129.5 A34 34 0 0 1 177.5 120" class="fig-arco" style="stroke:var(--c-incentro)" /><circle cx="80.5" cy="99.5" r="4.5" style="fill:var(--c-incentro)" class="fig-ponto"/><text x="80.5" y="89.5" text-anchor="middle" class="fig-txt" style="fill:var(--c-incentro)">M</text><text x="82.5" y="123.5" text-anchor="middle" class="fig-medida">?</text><text x="33.2" y="15.1" text-anchor="middle" class="fig-vert">A</text><text x="30.3" y="152.1" text-anchor="middle" class="fig-vert">B</text><text x="216.3" y="149.1" text-anchor="middle" class="fig-vert">C</text></svg></figure>
+      <div>
+        <p>O triângulo ABC é retângulo em A. As bissetrizes dos ângulos B̂ e Ĉ se encontram no incentro M. Quanto mede o ângulo <b>BM̂C</b>?</p>
+        <div class="ex-resposta">
+          <label>BM̂C = <input type="text" name="fix_5" data-gabarito="135" data-rotulo="Fixação 5: ângulo BMC (graus)" inputmode="decimal" class="campo-resposta" autocomplete="off"> °</label>
+          <button type="button" class="btn-mini btn-conferir" data-conferir="fix_5">Conferir</button>
+        </div>
+        <p class="ex-retorno" data-para="fix_5" aria-live="polite"></p>
+        <details class="dica"><summary>Preciso de uma dica</summary><p>A soma dos ângulos de um triângulo é 180°. Se Â = 90°, quanto vale B̂ + Ĉ? E as <b>metades</b> desses ângulos, que aparecem no triângulo BMC?</p></details>
+        <div class="resolucao" data-para="fix_5" hidden><p><b>Resolução:</b> No triângulo ABC: B̂ + Ĉ = 180° − 90° = 90°. As bissetrizes dividem esses ângulos ao meio, então, no triângulo BMC, os ângulos em B e em C somam 90° ÷ 2 = 45°. Logo, <b>BM̂C = 180° − 45° = 135°</b>.</p></div>
+      </div>
+    </div>
+    <label class="q-enunciado" for="fix_5_r">Como você pensou?</label>
+    <textarea id="fix_5_r" name="fix_5_r" rows="2" data-rotulo="Fixação 5: raciocínio"></textarea>
+  </div>
+
+  <!-- 6 -->
+  <div class="exercicio q" data-rotulo="Fixação 6">
+    <h2 class="ex-titulo"><span class="q-num">6</span> Descobrindo o ângulo Â <span class="nivel">★★★</span></h2>
+    <div class="ex-corpo">
+      <figure class="ex-fig"><svg viewBox="0 0 220 160" class="fig" role="img" aria-label="Bissetrizes de B e C se encontram em I formando 116 graus"><polygon points="95,22 15,140 205,140" class="fig-tri"/><line x1="15" y1="140" x2="100.6" y2="94.6" class="fig-linha" style="stroke:var(--c-incentro)"/><line x1="205" y1="140" x2="100.6" y2="94.6" class="fig-linha" style="stroke:var(--c-incentro)"/><path d="M88.3 101.2 A14 14 0 0 0 113.5 100.2" class="fig-arco" style="stroke:var(--tinta)" /><circle cx="100.6" cy="94.6" r="4.5" style="fill:var(--c-incentro)" class="fig-ponto"/><text x="100.6" y="84.6" text-anchor="middle" class="fig-txt" style="fill:var(--c-incentro)">I</text><text x="100.6" y="124.6" text-anchor="middle" class="fig-medida">116°</text><text x="95" y="52" text-anchor="middle" class="fig-medida">Â = ?</text><text x="93.5" y="15.1" text-anchor="middle" class="fig-vert">A</text><text x="4" y="149.8" text-anchor="middle" class="fig-vert">B</text><text x="216.2" y="149.4" text-anchor="middle" class="fig-vert">C</text></svg></figure>
+      <div>
+        <p>Em um triângulo ABC, as bissetrizes dos ângulos B̂ e Ĉ se encontram no ponto I formando um ângulo <b>BÎC de 116°</b>. Quanto mede o ângulo <b>Â</b> do triângulo?</p>
+        <div class="ex-resposta">
+          <label>Â = <input type="text" name="fix_6" data-gabarito="52" data-rotulo="Fixação 6: ângulo A (graus)" inputmode="decimal" class="campo-resposta" autocomplete="off"> °</label>
+          <button type="button" class="btn-mini btn-conferir" data-conferir="fix_6">Conferir</button>
+        </div>
+        <p class="ex-retorno" data-para="fix_6" aria-live="polite"></p>
+        <details class="dica"><summary>Preciso de uma dica</summary><p>Faça o caminho do exercício 5 ao contrário: no triângulo BIC, quanto somam as metades de B̂ e Ĉ? Então quanto vale B̂ + Ĉ inteiro?</p></details>
+        <div class="resolucao" data-para="fix_6" hidden><p><b>Resolução:</b> No triângulo BIC: B̂/2 + Ĉ/2 = 180° − 116° = 64°. Então B̂ + Ĉ = 2 × 64° = 128°. No triângulo ABC: <b>Â = 180° − 128° = 52°</b>.</p></div>
+      </div>
+    </div>
+    <label class="q-enunciado" for="fix_6_r">Como você pensou?</label>
+    <textarea id="fix_6_r" name="fix_6_r" rows="2" data-rotulo="Fixação 6: raciocínio"></textarea>
+  </div>
+
+  <!-- 7 -->
+  <div class="exercicio q" data-rotulo="Fixação 7">
+    <h2 class="ex-titulo"><span class="q-num">7</span> O ângulo no ortocentro <span class="nivel">★★★</span></h2>
+    <div class="ex-corpo">
+      <figure class="ex-fig"><svg viewBox="0 0 230 165" class="fig" role="img" aria-label="Triângulo ABC com B igual a 55 graus e C igual a 45 graus; alturas BE e CF se cortam em H; x é o ângulo BHC"><polygon points="98.2,33.2 20,145 210,145" class="fig-tri"/><line x1="20" y1="145" x2="115" y2="50" class="fig-linha" style="stroke:var(--c-ortocentro)"/><line x1="210" y1="145" x2="82.5" y2="55.7" class="fig-linha" style="stroke:var(--c-ortocentro)"/><line x1="98.2" y1="33.2" x2="98.2" y2="145" class="fig-tracejada"/><polyline points="119.2,54.2 115,58.5 110.8,54.2" class="fig-reto"/><polyline points="79.1,60.6 84,64.1 87.4,59.2" class="fig-reto"/><path d="M89.8 75.2 A12 12 0 0 0 108.1 73.6" class="fig-arco" style="stroke:var(--tinta)" /><circle cx="98.2" cy="66.8" r="4.5" style="fill:var(--c-ortocentro)" class="fig-ponto"/><text x="106.2" y="60.8" text-anchor="start" class="fig-txt" style="fill:var(--c-ortocentro)">H</text><text x="98.2" y="92.8" text-anchor="middle" class="fig-medida">x</text><text x="50" y="139" text-anchor="middle" class="fig-medida-p">55°</text><text x="180" y="139" text-anchor="middle" class="fig-medida-p">45°</text><text x="124" y="50" text-anchor="start" class="fig-txt">E</text><text x="73.5" y="55.7" text-anchor="end" class="fig-txt">F</text><text x="96.5" y="26.4" text-anchor="middle" class="fig-vert">A</text><text x="8.9" y="154.6" text-anchor="middle" class="fig-vert">B</text><text x="221.3" y="154.2" text-anchor="middle" class="fig-vert">C</text></svg></figure>
+      <div>
+        <p>No triângulo ABC, <b>B̂ = 55°</b> e <b>Ĉ = 45°</b>. As alturas BE e CF se cortam no ortocentro H. Calcule o valor de <b>x</b>, que é a medida do ângulo BĤC.</p>
+        <div class="ex-resposta">
+          <label>x = <input type="text" name="fix_7" data-gabarito="100" data-rotulo="Fixação 7: x (graus)" inputmode="decimal" class="campo-resposta" autocomplete="off"> °</label>
+          <button type="button" class="btn-mini btn-conferir" data-conferir="fix_7">Conferir</button>
+        </div>
+        <p class="ex-retorno" data-para="fix_7" aria-live="polite"></p>
+        <details class="dica"><summary>Preciso de uma dica</summary><p>Primeiro descubra Â. Depois olhe o quadrilátero AFHE: dois dos ângulos dele são retos (por quê?). A soma dos ângulos de um quadrilátero é 360°. Por fim, compare FĤE com BĤC.</p></details>
+        <div class="resolucao" data-para="fix_7" hidden><p><b>Resolução:</b> Â = 180° − 55° − 45° = 80°. No quadrilátero AFHE, os ângulos em F e em E medem 90° (são pés das alturas). Então FĤE = 360° − 90° − 90° − 80° = 100°. Os ângulos BĤC e FĤE são <b>opostos pelo vértice</b>, então <b>x = 100°</b>.</p></div>
+      </div>
+    </div>
+    <label class="q-enunciado" for="fix_7_r">Como você pensou?</label>
+    <textarea id="fix_7_r" name="fix_7_r" rows="2" data-rotulo="Fixação 7: raciocínio"></textarea>
+  </div>
+
+  <!-- 8 -->
+  <div class="exercicio q" data-rotulo="Fixação 8">
+    <h2 class="ex-titulo"><span class="q-num">8</span> O perímetro escondido <span class="nivel">★★★</span></h2>
+    <div class="ex-corpo">
+      <figure class="ex-fig"><svg viewBox="0 0 230 170" class="fig" role="img" aria-label="Circunferência de centro O inscrita no triângulo ABC; DE passa por O e é paralelo a BC; AB = 16 e AC = 20"><polygon points="34,21.3 18,158 138.4,158" class="fig-tri"/><circle cx="61" cy="119.7" r="38.3" class="fig-circ"/><line x1="22.5" y1="119.7" x2="109.2" y2="119.7" class="fig-linha" style="stroke:var(--c-incentro)"/><circle cx="61" cy="119.7" r="4" style="fill:var(--c-incentro)" class="fig-ponto"/><circle cx="22.5" cy="119.7" r="3.2" style="fill:var(--tinta)" class="fig-ponto"/><circle cx="109.2" cy="119.7" r="3.2" style="fill:var(--tinta)" class="fig-ponto"/><text x="65" y="135.7" text-anchor="start" class="fig-txt" style="fill:var(--c-incentro)">O</text><text x="14.5" y="123.7" text-anchor="end" class="fig-txt">D</text><text x="117.2" y="123.7" text-anchor="start" class="fig-txt">E</text><text x="14" y="89.7" text-anchor="end" class="fig-medida-p">16</text><text x="98.2" y="89.7" text-anchor="start" class="fig-medida-p">20</text><text x="30.3" y="14.9" text-anchor="middle" class="fig-vert">A</text><text x="9.5" y="171.5" text-anchor="middle" class="fig-vert">B</text><text x="148.7" y="169.2" text-anchor="middle" class="fig-vert">C</text></svg></figure>
+      <div>
+        <p>A circunferência de centro O está <b>inscrita</b> no triângulo ABC (O é o incentro). O segmento DE passa por O e é <b>paralelo</b> ao lado BC. Sabendo que <b>AB = 16</b> e <b>AC = 20</b>, calcule o <b>perímetro do triângulo ADE</b>.</p>
+        <div class="ex-resposta">
+          <label>Perímetro = <input type="text" name="fix_8" data-gabarito="36" data-rotulo="Fixação 8: perímetro de ADE" inputmode="decimal" class="campo-resposta" autocomplete="off"></label>
+          <button type="button" class="btn-mini btn-conferir" data-conferir="fix_8">Conferir</button>
+        </div>
+        <p class="ex-retorno" data-para="fix_8" aria-live="polite"></p>
+        <details class="dica"><summary>Preciso de uma dica</summary><p>O incentro está na bissetriz de B̂. Como DO é paralelo a BC, o ângulo DÔB é igual ao ângulo OB̂C (alternos internos). Então o triângulo DBO tem dois ângulos iguais… O que isso diz sobre DO e DB?</p></details>
+        <div class="resolucao" data-para="fix_8" hidden><p><b>Resolução:</b> BO é bissetriz, então DB̂O = OB̂C. Como DE ∥ BC, DÔB = OB̂C (alternos internos). Logo DB̂O = DÔB, e o triângulo DBO é isósceles: <b>DO = DB</b>. Do mesmo jeito, <b>EO = EC</b>. Então o perímetro de ADE é AD + DO + OE + EA = (AD + DB) + (EC + EA) = AB + AC = 16 + 20 = <b>36</b>.</p></div>
+      </div>
+    </div>
+    <label class="q-enunciado" for="fix_8_r">Como você pensou?</label>
+    <textarea id="fix_8_r" name="fix_8_r" rows="2" data-rotulo="Fixação 8: raciocínio"></textarea>
+  </div>
+
+  <p class="pequeno fonte-exercicios">Exercícios adaptados de: CEDERJ. <i>Geometria Básica</i>, Módulo 1, Aula 6: Pontos Notáveis de um Triângulo. Figuras redesenhadas para este caderno.</p>
+
+  <div class="navegacao">
+    <button type="button" class="btn btn-fantasma" data-ir="juntando">← Juntando tudo</button>
+    <button type="button" class="btn" data-ir="enviar">Próxima: Enviar →</button>
+  </div>
+</section>
+
+<!-- ===================== ENVIAR ===================== -->
+<section class="pagina" id="enviar" data-titulo="Enviar">
+  <p class="etiqueta c-cinza">Última página</p>
+  <h1 class="titulo-pagina">Revisar e enviar</h1>
+
+  <h2>Antes de enviar, pense um pouco</h2>
+  <div class="q" data-rotulo="Autoavaliação: o que aprendi">
+    <label class="q-enunciado" for="auto_1"><span class="q-num">1</span> O que você aprendeu neste caderno que não sabia antes?</label>
+    <textarea id="auto_1" name="auto_1" rows="3"></textarea>
+  </div>
+  <div class="q" data-rotulo="Autoavaliação: parte mais difícil">
+    <label class="q-enunciado" for="auto_2"><span class="q-num">2</span> Qual parte foi mais difícil? O que te ajudou a superar?</label>
+    <textarea id="auto_2" name="auto_2" rows="3"></textarea>
+  </div>
+
+  <h2>Seu progresso</h2>
+  <ul class="progresso" id="lista-progresso"></ul>
+
+  <div class="cartao cartao-envio">
+    <h2>Entregar para o professor</h2>
+    <p id="envio-identificacao"></p>
+    <div class="linha-botoes">
+      <button type="button" class="btn" id="btn-enviar">Enviar para o professor</button>
+      <button type="button" class="btn btn-secundario" id="btn-pdf">Baixar PDF</button>
+    </div>
+    <p class="envio-msg" id="envio-msg" role="status" aria-live="polite"></p>
+    <p class="pequeno">Para o PDF: na janela que abrir, escolha <b>Salvar como PDF</b> como destino. Guarde o arquivo como comprovante.</p>
+  </div>
+
+  <div class="navegacao">
+    <button type="button" class="btn btn-fantasma" data-ir="fixacao">← Fixação</button>
+    <button type="button" class="btn btn-fantasma" id="btn-recomecar">Apagar tudo e recomeçar</button>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <p>Proposta inspirada na sequência didática de Silva (2021), <i>Aprendizagem significativa de geometria no 8º ano do Ensino Fundamental</i>, PEMAT/UFRJ.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Arquivos gerados pelo LaTeX (oi.tex)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+*.lof
+*.lot
+
+# Segredos e variáveis locais
+.env
+.env.*
+*.local
+
+# Observação: NÃO ignorar js/config.js. O LEIAME.md manda o professor
+# editá-lo direto no GitHub para colocar o endereço de envio.
