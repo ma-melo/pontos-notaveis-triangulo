@@ -2,7 +2,7 @@
    CONFIGURAÇÃO DO PROFESSOR
    ---------------------------------------------------------
    Cole abaixo, entre as aspas, o endereço do "App da Web"
-   gerado pelo Google Apps Script (veja o LEIAME.md, passo 2).
+   gerado pelo Google Apps Script (veja o README.md, passo 2).
    Ele termina em /exec. Exemplo:
    URL_ENVIO: 'https://script.google.com/macros/s/AKfy.../exec'
 
@@ -10,9 +10,8 @@
    avisa o aluno para entregar o PDF.
    ========================================================= */
 window.CONFIG = {
-  URL_ENVIO: 'https://script.google.com/macros/s/AKfycbzqeq6obMlYyAopB9JyzNRmd8knfhQAacDyaRcSPqYcNO5B2V_9qrrNOHFsrrirsM6W/exec',
-
-  // Nome que aparece no rodapé do PDF (opcional)
+  URL_ENVIO: 'https://script.google.com/macros/s/AKfycbwYfg5aH4V1qlu_1O7floWtZrx3hloY6mkxUuLNDdOsZfaDbdXg269J6XLx2JB8fvnq/exec',
+  // Nome que aparece no cabeçalho do PDF (opcional)
   ESCOLA: '',
   PROFESSOR: ''
 };

@@ -33,5 +33,5 @@
 .env.*
 *.local
 
-# Observação: NÃO ignorar js/config.js. O LEIAME.md manda o professor
+# Observação: NÃO ignorar js/config.js. O README.md manda o professor
 # editá-lo direto no GitHub para colocar o endereço de envio.

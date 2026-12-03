@@ -19,7 +19,7 @@ Ambiente virtual de aprendizagem para o 8º ano. O aluno estuda os conceitos, co
 
 1. Entre em [github.com](https://github.com) (crie uma conta, se precisar).
 2. Clique em **New repository**. Dê um nome, por exemplo `pontos-notaveis`, deixe **Public** e clique em **Create repository**.
-3. Na página do repositório, clique em **uploading an existing file** e arraste **todo o conteúdo desta pasta** (o `index.html` e as pastas `css`, `js` e `apps-script`). Clique em **Commit changes**.
+3. Na página do repositório, clique em **uploading an existing file** e arraste **só o necessário**: o `index.html`, o `README.md` e as pastas `css`, `js` e `apps-script`. Não envie `.DS_Store` nem `oi.tex`. Clique em **Commit changes**.
 4. Vá em **Settings → Pages**. Em *Branch*, escolha `main` e a pasta `/ (root)`. Clique em **Save**.
 5. Em 1 ou 2 minutos aparece o endereço do site, algo como `https://seu-usuario.github.io/pontos-notaveis/`. Esse é o link para os alunos.
 
@@ -38,10 +38,12 @@ Ambiente virtual de aprendizagem para o 8º ano. O aluno estuda os conceitos, co
    URL_ENVIO: 'https://script.google.com/macros/s/AKfy.../exec',
    ```
    Clique em **Commit changes**. Em 1 minuto o site já envia para a planilha.
+   
+   > O `js/config.js` que está no repositório já traz um endereço de envio. Só faça este passo se criar uma planilha nova; caso contrário, mantenha o endereço atual.
 
 **Para testar:** abra o endereço `/exec` no navegador. Deve aparecer a mensagem *“O recebimento do Caderno de Pontos Notáveis está funcionando.”* Depois faça um envio de teste pelo site e veja a linha nova na aba **Respostas** da planilha.
 
-Cada envio vira uma linha, com nome, turma, progresso, se cada construção foi concluída, quais tipos de triângulo o aluno testou e uma coluna para cada pergunta. As múltiplas escolhas com gabarito chegam marcadas como `[correta]` ou `[incorreta]`. Se o aluno enviar de novo, entra uma linha nova (vale a mais recente).
+Cada envio vira uma linha, com nome, turma, número (Nº), progresso, se o desafio do posto foi resolvido, se cada construção foi concluída, quais tipos de triângulo o aluno testou e uma coluna para cada pergunta. As múltiplas escolhas com gabarito chegam marcadas como `[correta]` ou `[incorreta]`. Se o aluno enviar de novo, entra uma linha nova (vale a mais recente).
 
 > **Se mudar o código do Apps Script depois**, use *Implantar → Gerenciar implantações → editar → Nova versão*, para manter o mesmo endereço.
 
